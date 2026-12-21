@@ -5,6 +5,11 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20(Vanilla%20JS)-informational)](#tech-stack--project-structure)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+<p align="center">
+  <a href="https://berkaymanci.cloud/"><img src="https://img.shields.io/badge/WEB-berkaymanci.cloud-0F172A?style=for-the-badge&labelColor=1E293B" alt="berkaymanci.cloud" /></a>
+  <a href="mailto:contact@berkaymanci.cloud"><img src="https://img.shields.io/badge/MAIL-contact%40berkaymanci.cloud-2563EB?style=for-the-badge&labelColor=1E293B" alt="contact@berkaymanci.cloud" /></a>
+</p>
+
 **A minimalist Chrome New Tab extension (Manifest V3) displaying a live clock, localized date, and current weather — built with zero external libraries.**
 
 **Live Web Preview:** [https://ismimberkay.github.io/cleartab/](https://ismimberkay.github.io/cleartab/) — open the new tab page directly in any browser, or install it as a Chrome extension.
@@ -177,7 +182,3 @@ cleartab/
 ## License
 
 MIT — see [LICENSE](LICENSE).
-
----
-
-[berkaymanci.cloud](https://berkaymanci.cloud/)
