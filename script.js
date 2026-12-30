@@ -230,7 +230,7 @@
         const cached = readCache();
         if (!cached) return false;
 
-        applyWeatherUI(cached, { offline: true });
+        applyWeatherUI(cached, { offline: false });
         return true;
     }
 
@@ -264,6 +264,10 @@
 
             if (!current) {
                 throw new Error("Beklenen veri alanı bulunamadı");
+            }
+
+            if (current.temperature_2m == null || current.weather_code == null) {
+                throw new Error("Geçersiz hava durumu verisi");
             }
 
             const rawTemp = Number(current.temperature_2m);
