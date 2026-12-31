@@ -1,9 +1,9 @@
 # ClearTab
 
-[![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4)](#installation)
-[![Version](https://img.shields.io/badge/Version-v1.4.0-2ea44f)](#changelog)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20(Vanilla%20JS)-informational)](#tech-stack--project-structure)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?style=flat-square)](#installation)
+[![Version: v1.4.0](https://img.shields.io/badge/Version-v1.4.0-2563EB?style=flat-square)](https://github.com/ismimberkay/cleartab/releases/latest)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20(Vanilla%20JS)-informational?style=flat-square)](#tech-stack--project-structure)
+[![License: MIT](https://img.shields.io/badge/License-MIT-475569?style=flat-square)](LICENSE)
 
 <p align="center">
   <a href="https://berkaymanci.cloud/"><img src="https://img.shields.io/badge/WEB-berkaymanci.cloud-0F172A?style=for-the-badge&labelColor=1E293B" alt="berkaymanci.cloud" /></a>
